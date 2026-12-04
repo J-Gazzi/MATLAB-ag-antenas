@@ -196,10 +196,4 @@ Com w muito pequeno, o ganho por remover uma antena redundante é tão pequeno q
 
 ---
 
-## 6. Roteiro sugerido para o pitch (3 a 5 min)
-1. **(30 s)** Problema: região, antenas, objetivo duplo.
-2. **(60 s)** Modelagem: cromossomo, cálculo de área por grade e fitness F = C − 0,02·n.
-3. **(90 s)** `demo_animacao` rodando: 200 km² (converge para 1 antena central) e 800 km² (4 antenas se organizando).
-4. **(45 s)** `main`: tabela das 10 execuções e melhor solução.
-5. **(45 s)** Estudo de parâmetros: população, mutação e peso w.
-6. **(15 s)** Conclusão.
+
