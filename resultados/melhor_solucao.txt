@@ -1,0 +1,7 @@
+Melhor solucao - execucao 6
+Antena 1: x = 7.0720 km, y = 7.0551 km
+Antenas: 1
+Area coberta: 199.9996 km2
+Cobertura: 100.000 %
+Sobreposicao: 0.0000 km2
+Fitness: 0.98000
